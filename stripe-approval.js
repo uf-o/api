@@ -19,7 +19,7 @@
 // ⬇️ Ce fichier va dans api/stripe-approval.js dans ton projet Vercel
 
 const BASE44_API_URL = "https://api.base44.com/api/apps"; // URL de base de l'API Base44
-const APP_ID = "TON_APP_ID"; // 👈 Remplace par ton App ID (visible dans l'URL de ton app)
+const APP_ID = "69dfeeedbc533bf33300ca3a"; // 👈 Remplace par ton App ID (visible dans l'URL de ton app)
 // eslint-disable-next-line no-undef
 const BASE44_API_KEY = typeof process !== "undefined" ? process.env.BASE44_API_KEY : undefined; // Clé API Base44 (variable d'env sur Vercel)
 
